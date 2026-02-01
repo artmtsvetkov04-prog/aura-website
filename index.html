@@ -6,28 +6,25 @@
     <title>AURA | Креативное агентство</title>
     <meta name="description" content="Креативное агентство AURA - создаем уникальные цифровые продукты">
     
-    <!-- Шрифты Google -->
+    <!-- Шрифты -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
-    <!-- Иконки Font Awesome -->
+    <!-- Иконки -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
-    <!-- Swiper CSS -->
+    <!-- Библиотеки -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
-    
-    <!-- AOS CSS -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     
-    <!-- Основные стили -->
+    <!-- Наши стили -->
     <link rel="stylesheet" href="css/style.css">
     
-    <!-- Фавикон -->
     <link rel="icon" type="image/svg+xml" href="images/icons/favicon.svg">
 </head>
 <body>
-    <!-- Preloader -->
+    <!-- Прелоадер -->
     <div class="preloader">
         <div class="preloader__content">
             <div class="preloader__logo">AURA</div>
@@ -35,27 +32,25 @@
         </div>
     </div>
 
-    <!-- Шапка с навигацией -->
+    <!-- Шапка -->
     <header class="header" id="header">
         <div class="container">
             <nav class="nav">
-                <a href="#hero" class="logo" aria-label="AURA - на главную">
-                    <span class="logo__text">AURA</span>
-                </a>
+                <a href="#hero" class="logo">AURA</a>
                 
-                <button class="nav__toggle" aria-label="Меню" aria-expanded="false">
+                <button class="nav__toggle">
                     <span class="nav__toggle-line"></span>
                     <span class="nav__toggle-line"></span>
                     <span class="nav__toggle-line"></span>
                 </button>
                 
                 <ul class="nav__list">
-                    <li class="nav__item"><a href="#hero" class="nav__link">Главная</a></li>
-                    <li class="nav__item"><a href="#services" class="nav__link">Услуги</a></li>
-                    <li class="nav__item"><a href="#portfolio" class="nav__link">Портфолио</a></li>
-                    <li class="nav__item"><a href="#process" class="nav__link">Процесс</a></li>
-                    <li class="nav__item"><a href="#blog" class="nav__link">Блог</a></li>
-                    <li class="nav__item"><a href="#contact" class="nav__link">Контакты</a></li>
+                    <li><a href="#hero" class="nav__link">Главная</a></li>
+                    <li><a href="#services" class="nav__link">Услуги</a></li>
+                    <li><a href="#portfolio" class="nav__link">Портфолио</a></li>
+                    <li><a href="#process" class="nav__link">Процесс</a></li>
+                    <li><a href="#blog" class="nav__link">Блог</a></li>
+                    <li><a href="#contact" class="nav__link">Контакты</a></li>
                 </ul>
                 
                 <a href="#contact" class="btn btn--cta">Обсудить проект</a>
@@ -63,13 +58,12 @@
         </div>
     </header>
 
-    <!-- Главная секция (Hero) -->
+    <!-- Главный экран -->
     <section class="hero" id="hero">
         <div class="hero__video-container">
             <video class="hero__video" autoplay muted loop playsinline>
                 <source src="videos/hero-bg.mp4" type="video/mp4">
-                <!-- Fallback изображение если видео не загрузится -->
-                <img src="images/hero-fallback.jpg" alt="Фоновое изображение">
+                <img src="images/hero-fallback.jpg" alt="Фон">
             </video>
             <div class="hero__video-overlay"></div>
         </div>
@@ -93,14 +87,14 @@
             </div>
         </div>
         
-        <a href="#services" class="hero__scroll" aria-label="Прокрутить вниз">
+        <a href="#services" class="hero__scroll">
             <div class="hero__scroll-mouse">
                 <div class="hero__scroll-wheel"></div>
             </div>
         </a>
     </section>
 
-    <!-- Секция услуг -->
+    <!-- Услуги -->
     <section class="section services" id="services">
         <div class="container">
             <div class="section__header">
@@ -111,55 +105,43 @@
             </div>
             
             <div class="services__grid">
-                <!-- Карточка услуги 1 -->
                 <div class="service-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="service-card__icon">
-                        <i class="fas fa-paint-brush"></i>
-                    </div>
+                    <div class="service-card__icon"><i class="fas fa-paint-brush"></i></div>
                     <h3 class="service-card__title">Веб-дизайн</h3>
                     <p class="service-card__description">
                         Создаем уникальные интерфейсы, которые решают бизнес-задачи и привлекают внимание
                     </p>
                     <button class="service-card__btn" data-modal="design">
-                        <span>Подробнее</span>
-                        <i class="fas fa-arrow-right"></i>
+                        <span>Подробнее</span><i class="fas fa-arrow-right"></i>
                     </button>
                 </div>
                 
-                <!-- Карточка услуги 2 -->
                 <div class="service-card" data-aos="fade-up" data-aos-delay="300">
-                    <div class="service-card__icon">
-                        <i class="fas fa-code"></i>
-                    </div>
+                    <div class="service-card__icon"><i class="fas fa-code"></i></div>
                     <h3 class="service-card__title">Frontend-разработка</h3>
                     <p class="service-card__description">
                         Современная адаптивная верстка, интерактивные элементы и анимации
                     </p>
                     <button class="service-card__btn" data-modal="frontend">
-                        <span>Подробнее</span>
-                        <i class="fas fa-arrow-right"></i>
+                        <span>Подробнее</span><i class="fas fa-arrow-right"></i>
                     </button>
                 </div>
                 
-                <!-- Карточка услуги 3 -->
                 <div class="service-card" data-aos="fade-up" data-aos-delay="400">
-                    <div class="service-card__icon">
-                        <i class="fas fa-palette"></i>
-                    </div>
+                    <div class="service-card__icon"><i class="fas fa-palette"></i></div>
                     <h3 class="service-card__title">Брендинг</h3>
                     <p class="service-card__description">
                         Разработка уникального визуального образа и айдентики для вашего бизнеса
                     </p>
                     <button class="service-card__btn" data-modal="branding">
-                        <span>Подробнее</span>
-                        <i class="fas fa-arrow-right"></i>
+                        <span>Подробнее</span><i class="fas fa-arrow-right"></i>
                     </button>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Секция портфолио -->
+    <!-- Портфолио -->
     <section class="section portfolio" id="portfolio">
         <div class="container">
             <div class="section__header">
@@ -169,7 +151,6 @@
                 </p>
             </div>
             
-            <!-- Фильтры портфолио -->
             <div class="portfolio__filters" data-aos="fade-up" data-aos-delay="200">
                 <button class="portfolio__filter active" data-filter="all">Все</button>
                 <button class="portfolio__filter" data-filter="landing">Лендинги</button>
@@ -177,13 +158,11 @@
                 <button class="portfolio__filter" data-filter="branding">Брендинг</button>
             </div>
             
-            <!-- Сетка портфолио (Masonry) -->
             <div class="portfolio__grid" id="portfolioGrid">
-                <!-- Проект 1 -->
                 <div class="portfolio__item" data-category="landing" data-aos="fade-up">
                     <div class="portfolio__item-inner">
                         <div class="portfolio__image">
-                            <img src="images/portfolio/project1.jpg" alt="Лендинг для стартапа" loading="lazy">
+                            <img src="images/portfolio/project1.jpg" alt="Проект 1" loading="lazy">
                         </div>
                         <div class="portfolio__overlay">
                             <h3 class="portfolio__title">Лендинг для стартапа</h3>
@@ -193,11 +172,10 @@
                     </div>
                 </div>
                 
-                <!-- Проект 2 -->
                 <div class="portfolio__item" data-category="corporate" data-aos="fade-up" data-aos-delay="100">
                     <div class="portfolio__item-inner">
                         <div class="portfolio__image">
-                            <img src="images/portfolio/project2.jpg" alt="Корпоративный сайт" loading="lazy">
+                            <img src="images/portfolio/project2.jpg" alt="Проект 2" loading="lazy">
                         </div>
                         <div class="portfolio__overlay">
                             <h3 class="portfolio__title">Корпоративный сайт</h3>
@@ -207,11 +185,10 @@
                     </div>
                 </div>
                 
-                <!-- Проект 3 -->
                 <div class="portfolio__item" data-category="branding" data-aos="fade-up" data-aos-delay="200">
                     <div class="portfolio__item-inner">
                         <div class="portfolio__image">
-                            <img src="images/portfolio/project3.jpg" alt="Брендинг кафе" loading="lazy">
+                            <img src="images/portfolio/project3.jpg" alt="Проект 3" loading="lazy">
                         </div>
                         <div class="portfolio__overlay">
                             <h3 class="portfolio__title">Брендинг кафе</h3>
@@ -220,39 +197,11 @@
                         </div>
                     </div>
                 </div>
-                
-                <!-- Проект 4 -->
-                <div class="portfolio__item" data-category="landing" data-aos="fade-up" data-aos-delay="300">
-                    <div class="portfolio__item-inner">
-                        <div class="portfolio__image">
-                            <img src="images/portfolio/project4.jpg" alt="E-commerce платформа" loading="lazy">
-                        </div>
-                        <div class="portfolio__overlay">
-                            <h3 class="portfolio__title">E-commerce платформа</h3>
-                            <p class="portfolio__category">Лендинг</p>
-                            <button class="portfolio__btn" data-project="4">Смотреть кейс</button>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Проект 5 -->
-                <div class="portfolio__item" data-category="corporate" data-aos="fade-up" data-aos-delay="400">
-                    <div class="portfolio__item-inner">
-                        <div class="portfolio__image">
-                            <img src="images/portfolio/project5.jpg" alt="Мобильное приложение" loading="lazy">
-                        </div>
-                        <div class="portfolio__overlay">
-                            <h3 class="portfolio__title">Мобильное приложение</h3>
-                            <p class="portfolio__category">Корпоративный</p>
-                            <button class="portfolio__btn" data-project="5">Смотреть кейс</button>
-                        </div>
-                    </div>
-                </div>
             </div>
         </div>
     </section>
 
-    <!-- Секция процесса -->
+    <!-- Процесс (ТВОЙ КОНТЕНТ) -->
     <section class="section process" id="process">
         <div class="container">
             <div class="section__header">
@@ -262,8 +211,8 @@
                 </p>
             </div>
             
+            <!-- Вертикальная timeline -->
             <div class="process__timeline">
-                <!-- Этап 1 -->
                 <div class="process__step" data-aos="fade-right">
                     <div class="process__step-number">01</div>
                     <div class="process__step-content">
@@ -274,7 +223,6 @@
                     </div>
                 </div>
                 
-                <!-- Этап 2 -->
                 <div class="process__step" data-aos="fade-left" data-aos-delay="100">
                     <div class="process__step-number">02</div>
                     <div class="process__step-content">
@@ -285,7 +233,6 @@
                     </div>
                 </div>
                 
-                <!-- Этап 3 -->
                 <div class="process__step" data-aos="fade-right" data-aos-delay="200">
                     <div class="process__step-number">03</div>
                     <div class="process__step-content">
@@ -296,7 +243,6 @@
                     </div>
                 </div>
                 
-                <!-- Этап 4 -->
                 <div class="process__step" data-aos="fade-left" data-aos-delay="300">
                     <div class="process__step-number">04</div>
                     <div class="process__step-content">
@@ -307,7 +253,6 @@
                     </div>
                 </div>
                 
-                <!-- Этап 5 -->
                 <div class="process__step" data-aos="fade-right" data-aos-delay="400">
                     <div class="process__step-number">05</div>
                     <div class="process__step-content">
@@ -321,7 +266,7 @@
         </div>
     </section>
 
-    <!-- Секция блога -->
+    <!-- Блог -->
     <section class="section blog" id="blog">
         <div class="container">
             <div class="section__header">
@@ -332,50 +277,41 @@
             </div>
             
             <div class="blog__grid" data-aos="fade-up" data-aos-delay="200">
-                <!-- Статья 1 -->
                 <article class="blog__card">
                     <div class="blog__card-image">
-                        <img src="images/blog/blog1.jpg" alt="Тренды веб-дизайна 2024" loading="lazy">
+                        <img src="images/blog/blog1.jpg" alt="Тренды дизайна" loading="lazy">
                         <span class="blog__card-tag">Дизайн</span>
                     </div>
                     <div class="blog__card-content">
-                        <time class="blog__card-date" datetime="2024-01-15">15 января 2024</time>
+                        <time datetime="2024-01-15">15 января 2024</time>
                         <h3 class="blog__card-title">Тренды веб-дизайна в 2024 году</h3>
-                        <p class="blog__card-excerpt">
-                            Какие тенденции будут определять лицо веба в ближайшем году...
-                        </p>
+                        <p class="blog__card-excerpt">Какие тенденции будут определять лицо веба в ближайшем году...</p>
                         <a href="#" class="blog__card-link">Читать статью <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </article>
                 
-                <!-- Статья 2 -->
                 <article class="blog__card">
                     <div class="blog__card-image">
-                        <img src="images/blog/blog2.jpg" alt="Оптимизация скорости сайта" loading="lazy">
+                        <img src="images/blog/blog2.jpg" alt="Оптимизация" loading="lazy">
                         <span class="blog__card-tag">Разработка</span>
                     </div>
                     <div class="blog__card-content">
-                        <time class="blog__card-date" datetime="2024-01-10">10 января 2024</time>
+                        <time datetime="2024-01-10">10 января 2024</time>
                         <h3 class="blog__card-title">Как ускорить загрузку сайта</h3>
-                        <p class="blog__card-excerpt">
-                            Практические советы по оптимизации производительности...
-                        </p>
+                        <p class="blog__card-excerpt">Практические советы по оптимизации производительности...</p>
                         <a href="#" class="blog__card-link">Читать статью <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </article>
                 
-                <!-- Статья 3 -->
                 <article class="blog__card">
                     <div class="blog__card-image">
-                        <img src="images/blog/blog3.jpg" alt="UI/UX для мобильных" loading="lazy">
+                        <img src="images/blog/blog3.jpg" alt="Мобильный UI/UX" loading="lazy">
                         <span class="blog__card-tag">UI/UX</span>
                     </div>
                     <div class="blog__card-content">
-                        <time class="blog__card-date" datetime="2024-01-05">5 января 2024</time>
+                        <time datetime="2024-01-05">5 января 2024</time>
                         <h3 class="blog__card-title">Особенности мобильного UI/UX</h3>
-                        <p class="blog__card-excerpt">
-                            Как создавать удобные интерфейсы для мобильных устройств...
-                        </p>
+                        <p class="blog__card-excerpt">Как создавать удобные интерфейсы для мобильных устройств...</p>
                         <a href="#" class="blog__card-link">Читать статью <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </article>
@@ -387,7 +323,7 @@
         </div>
     </section>
 
-    <!-- Секция контактов -->
+    <!-- Контакты -->
     <section class="section contact" id="contact">
         <div class="container">
             <div class="section__header">
@@ -398,28 +334,22 @@
             </div>
             
             <div class="contact__content">
-                <!-- Форма обратной связи -->
                 <div class="contact__form-container" data-aos="fade-right" data-aos-delay="200">
-                    <form class="contact__form" id="contactForm" action="https://formsubmit.co/ваш-email@gmail.com" method="POST">
-                        <!-- FormSubmit.co настройки -->
-                        <input type="hidden" name="_captcha" value="false">
-                        <input type="hidden" name="_subject" value="Новая заявка с сайта AURA">
-                        <input type="hidden" name="_next" value="https://ваш-сайт.ru/thanks.html">
-                        
+                    <form class="contact__form" id="contactForm">
                         <div class="form__group">
-                            <input type="text" name="name" id="name" class="form__input" placeholder=" " required>
+                            <input type="text" id="name" class="form__input" placeholder=" " required>
                             <label for="name" class="form__label">Ваше имя *</label>
                             <div class="form__error"></div>
                         </div>
                         
                         <div class="form__group">
-                            <input type="email" name="email" id="email" class="form__input" placeholder=" " required>
+                            <input type="email" id="email" class="form__input" placeholder=" " required>
                             <label for="email" class="form__label">Email *</label>
                             <div class="form__error"></div>
                         </div>
                         
                         <div class="form__group">
-                            <textarea name="message" id="message" class="form__input form__textarea" placeholder=" " rows="5" required></textarea>
+                            <textarea id="message" class="form__input form__textarea" placeholder=" " rows="5" required></textarea>
                             <label for="message" class="form__label">Сообщение *</label>
                             <div class="form__error"></div>
                         </div>
@@ -433,61 +363,44 @@
                     </form>
                 </div>
                 
-                <!-- Контактная информация -->
                 <div class="contact__info" data-aos="fade-left" data-aos-delay="300">
                     <div class="contact__info-item">
-                        <div class="contact__info-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
+                        <div class="contact__info-icon"><i class="fas fa-map-marker-alt"></i></div>
                         <div class="contact__info-content">
-                            <h3 class="contact__info-title">Адрес</h3>
-                            <p class="contact__info-text">Москва, ул. Примерная, 123</p>
+                            <h3>Адрес</h3>
+                            <p>Москва, ул. Примерная, 123</p>
                         </div>
                     </div>
                     
                     <div class="contact__info-item">
-                        <div class="contact__info-icon">
-                            <i class="fas fa-phone"></i>
-                        </div>
+                        <div class="contact__info-icon"><i class="fas fa-phone"></i></div>
                         <div class="contact__info-content">
-                            <h3 class="contact__info-title">Телефон</h3>
-                            <a href="tel:+79991234567" class="contact__info-link">+7 (999) 123-45-67</a>
+                            <h3>Телефон</h3>
+                            <a href="tel:+79991234567">+7 (999) 123-45-67</a>
                         </div>
                     </div>
                     
                     <div class="contact__info-item">
-                        <div class="contact__info-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
+                        <div class="contact__info-icon"><i class="fas fa-envelope"></i></div>
                         <div class="contact__info-content">
-                            <h3 class="contact__info-title">Email</h3>
-                            <a href="mailto:hello@aura-agency.ru" class="contact__info-link">hello@aura-agency.ru</a>
+                            <h3>Email</h3>
+                            <a href="mailto:hello@aura-agency.ru">hello@aura-agency.ru</a>
                         </div>
                     </div>
                     
-                    <!-- Социальные сети -->
                     <div class="contact__social">
-                        <h3 class="contact__social-title">Мы в соцсетях</h3>
+                        <h3>Мы в соцсетях</h3>
                         <div class="contact__social-links">
-                            <a href="#" class="contact__social-link" aria-label="Behance">
-                                <i class="fab fa-behance"></i>
-                            </a>
-                            <a href="#" class="contact__social-link" aria-label="Dribbble">
-                                <i class="fab fa-dribbble"></i>
-                            </a>
-                            <a href="#" class="contact__social-link" aria-label="Telegram">
-                                <i class="fab fa-telegram"></i>
-                            </a>
-                            <a href="#" class="contact__social-link" aria-label="Instagram">
-                                <i class="fab fa-instagram"></i>
-                            </a>
+                            <a href="#" class="contact__social-link"><i class="fab fa-behance"></i></a>
+                            <a href="#" class="contact__social-link"><i class="fab fa-dribbble"></i></a>
+                            <a href="#" class="contact__social-link"><i class="fab fa-telegram"></i></a>
+                            <a href="#" class="contact__social-link"><i class="fab fa-instagram"></i></a>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
         
-        <!-- Карта (Яндекс Карты) -->
         <div class="contact__map" data-aos="fade-up" data-aos-delay="400">
             <div id="map" style="height: 400px;"></div>
         </div>
@@ -497,45 +410,26 @@
     <footer class="footer">
         <div class="container">
             <div class="footer__content">
-                <a href="#hero" class="footer__logo">
-                    <span class="footer__logo-text">AURA</span>
-                </a>
-                
-                <p class="footer__description">
-                    Креативное агентство, создающее цифровые продукты будущего
-                </p>
-                
+                <a href="#hero" class="footer__logo">AURA</a>
+                <p>Креативное агентство, создающее цифровые продукты будущего</p>
                 <div class="footer__social">
-                    <a href="#" class="footer__social-link" aria-label="Behance">
-                        <i class="fab fa-behance"></i>
-                    </a>
-                    <a href="#" class="footer__social-link" aria-label="Dribbble">
-                        <i class="fab fa-dribbble"></i>
-                    </a>
-                    <a href="#" class="footer__social-link" aria-label="Telegram">
-                        <i class="fab fa-telegram"></i>
-                    </a>
-                    <a href="#" class="footer__social-link" aria-label="Instagram">
-                        <i class="fab fa-instagram"></i>
-                    </a>
+                    <a href="#"><i class="fab fa-behance"></i></a>
+                    <a href="#"><i class="fab fa-dribbble"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
                 </div>
-                
-                <p class="footer__copyright">
-                    &copy; 2024 AURA Agency. Все права защищены.
-                </p>
+                <p>&copy; 2024 AURA Agency. Все права защищены.</p>
             </div>
         </div>
     </footer>
 
-    <!-- Модальные окна (для услуг) -->
+    <!-- Модальные окна -->
     <div class="modal" id="modalDesign">
         <div class="modal__content">
-            <button class="modal__close" aria-label="Закрыть">
-                <i class="fas fa-times"></i>
-            </button>
-            <h3 class="modal__title">Веб-дизайн</h3>
+            <button class="modal__close"><i class="fas fa-times"></i></button>
+            <h3>Веб-дизайн</h3>
             <div class="modal__body">
-                <p>Мы создаем не просто красивые сайты, а интерфейсы, которые решают конкретные бизнес-задачи. Наш подход включает:</p>
+                <p>Мы создаем не просто красивые сайты, а интерфейсы, которые решают конкретные бизнес-задачи.</p>
                 <ul>
                     <li>Исследование целевой аудитории</li>
                     <li>Создание пользовательских сценариев</li>
@@ -547,35 +441,11 @@
         </div>
     </div>
 
-    <!-- Модальное окно проекта (для портфолио) -->
-    <div class="modal modal--portfolio" id="modalProject">
-        <div class="modal__content modal__content--portfolio">
-            <button class="modal__close" aria-label="Закрыть">
-                <i class="fas fa-times"></i>
-            </button>
-            <div class="portfolio-modal">
-                <!-- Контент подгружается через JS -->
-            </div>
-        </div>
-    </div>
-
     <!-- Скрипты -->
-    <!-- Swiper JS -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
-    
-    <!-- AOS JS -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    
-    <!-- Яндекс Карты API -->
-    <script src="https://api-maps.yandex.ru/2.1/?apikey=ваш-api-ключ&lang=ru_RU" defer></script>
-    
-    <!-- Основной JS -->
     <script src="js/main.js" defer></script>
-    
-    <!-- Инициализация AOS -->
     <script src="js/aos-init.js" defer></script>
-    
-    <!-- Инициализация Swiper -->
     <script src="js/swiper-init.js" defer></script>
 </body>
 </html>
